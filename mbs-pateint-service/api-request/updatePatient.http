@@ -1,0 +1,10 @@
+PUT http://localhost:4000/patients/16
+Content-Type:application/json
+
+{
+  "name": "Zohn Doe",
+  "email": "ztest@yahoo.com",
+  "address": "40 main street",
+  "dateOfBirth": "1995-09-09",
+  "registeredDate": "2024-11-03"
+}
